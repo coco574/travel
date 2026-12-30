@@ -1,0 +1,48 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;padding:28px;background:#f8f8f8;font-family:Pretendard,'Malgun Gothic',system-ui,sans-serif;color:#222;width:900px}
+h1{font-size:20px;margin:0 0 18px}
+.card{margin-bottom:18px}
+.label{font-size:14px;font-weight:700;margin:0 0 6px;color:#444}
+.bar{height:60px;background:#5c1680;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 20px;border-radius:12px}
+.bar.light{background:#fff;color:#222;box-shadow:0 1px 2px #0000000a,0 4px 14px #0000000f}
+.nav{display:flex;gap:6px;font-size:13px;opacity:.8}
+.nav span{padding:6px 12px;border-radius:999px}
+.nav .on{background:#fff;color:#5c1680;opacity:1}
+.light .nav .on{background:#5c1680;color:#fff}
+.logo{display:flex;align-items:center;gap:10px}
+.wm{font-weight:800;font-size:18px;letter-spacing:-.02em}
+.sub{font-size:11px;opacity:.75;font-weight:500;letter-spacing:.04em}
+</style></head><body>
+<h1>헤더 로고 디자인 제안 (A~E)</h1>
+
+<div class="card"><p class="label">A. 비행기 마크 + 굵은 워드마크</p>
+<div class="bar"><div class="logo">
+<svg width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#ffc926"/><path fill="#5c1680" d="M16 6 L18.6 14 L26 16 L26 18 L18.6 17 L18 23 L20.5 25 L20.5 26.5 L16 25.4 L11.5 26.5 L11.5 25 L14 23 L13.4 17 L6 18 L6 16 L13.4 14 Z"/></svg>
+<span class="wm">여행 플래너</span></div>
+<div class="nav"><span class="on">홈</span><span>검색</span><span>내 여행</span></div></div></div>
+
+<div class="card"><p class="label">B. 지도 핀 + 노란 밑줄 포인트</p>
+<div class="bar"><div class="logo">
+<svg width="26" height="30" viewBox="0 0 26 30"><path fill="#ffc926" d="M13 29 C13 29 2 17 2 11 A11 11 0 0 1 24 11 C24 17 13 29 13 29 Z"/><circle cx="13" cy="11" r="4.5" fill="#5c1680"/></svg>
+<span class="wm" style="position:relative">여행 플래너<span style="position:absolute;left:0;right:0;bottom:-4px;height:3px;background:#ffc926;border-radius:2px"></span></span></div>
+<div class="nav"><span class="on">홈</span><span>검색</span><span>내 여행</span></div></div></div>
+
+<div class="card"><p class="label">C. 큰 "여행" + 노란 "플래너" 뱃지</p>
+<div class="bar"><div class="logo">
+<span class="wm" style="font-size:22px">여행</span>
+<span style="background:#ffc926;color:#222;font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px;transform:rotate(-3deg)">플래너</span></div>
+<div class="nav"><span class="on">홈</span><span>검색</span><span>내 여행</span></div></div></div>
+
+<div class="card"><p class="label">D. 나침반 배지 + 워드마크 2줄 (영문 보조)</p>
+<div class="bar"><div class="logo">
+<svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#ffc926"/><circle cx="20" cy="20" r="11" fill="none" stroke="#5c1680" stroke-width="3"/><polygon points="20,10 23,20 20,18 17,20" fill="#5c1680"/></svg>
+<div style="display:flex;flex-direction:column;line-height:1.1"><span class="wm">여행 플래너</span><span class="sub">TRAVEL PLANNER</span></div></div>
+<div class="nav"><span class="on">홈</span><span>검색</span><span>내 여행</span></div></div></div>
+
+<div class="card"><p class="label">E. 흰 헤더 + 경로 점선 마크 (라이트 톤)</p>
+<div class="bar light"><div class="logo">
+<svg width="36" height="30" viewBox="0 0 36 30"><path d="M5 24 C12 16 14 16 18 14 S26 6 31 5" fill="none" stroke="#5c1680" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="5" cy="24" r="4.5" fill="#5c1680"/><circle cx="18" cy="14" r="4.5" fill="#ffc926"/><circle cx="31" cy="5" r="4.5" fill="#5c1680"/></svg>
+<span class="wm" style="color:#5c1680">여행 플래너</span></div>
+<div class="nav"><span class="on">홈</span><span>검색</span><span>내 여행</span></div></div></div>
+</body></html>

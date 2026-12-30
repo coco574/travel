@@ -1,0 +1,119 @@
+{
+  "seoul-gyeongbok": {
+    "file": "seoul-gyeongbok.jpg",
+    "title": "경복궁",
+    "sourceFile": "광화문_월대.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EA%B2%BD%EB%B3%B5%EA%B6%81",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+    "artist": "서울관광 아카이브"
+  },
+  "seoul-bukchon": {
+    "file": "seoul-bukchon.jpg",
+    "title": "북촌 한옥마을",
+    "sourceFile": "Bukchon_Hanok_Village_북촌_한옥마을_October_1_2020_15.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C%20%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "S h y numis"
+  },
+  "seoul-namsan": {
+    "file": "seoul-namsan.jpg",
+    "title": "남산서울타워",
+    "sourceFile": "Seoul Tower from Namsan Park (9595146693).jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "travel oriented from Manila, Philippines"
+  },
+  "seoul-gwangjang": {
+    "file": "seoul-gwangjang.jpg",
+    "title": "광장시장",
+    "sourceFile": "Gwangjangmarket_mainentrance.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jocelyndurrey"
+  },
+  "seoul-hongdae": {
+    "file": "seoul-hongdae.jpg",
+    "title": "홍대입구역",
+    "sourceFile": "239_Hongik_University_Line_2_platforms_20240630_101906.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%ED%99%8D%EB%8C%80%EC%9E%85%EA%B5%AC%EC%97%AD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ZKang123"
+  },
+  "busan-haeundae": {
+    "file": "busan-haeundae.jpg",
+    "title": "해운대해수욕장",
+    "sourceFile": "Haeundae_Beach_in_Busan.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%ED%95%B4%EC%9A%B4%EB%8C%80%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "StephNurnberg"
+  },
+  "busan-gamcheon": {
+    "file": "busan-gamcheon.jpg",
+    "title": "감천문화마을",
+    "sourceFile": "Gamcheon_Colored_Houses,_Busan,_Korea.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ken Eckert"
+  },
+  "busan-jagalchi": {
+    "file": "busan-jagalchi.jpg",
+    "title": "자갈치시장",
+    "sourceFile": "Jagalchi_Market_20200523_019.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EC%9E%90%EA%B0%88%EC%B9%98%EC%8B%9C%EC%9E%A5",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mobius6"
+  },
+  "busan-haedong": {
+    "file": "busan-haedong.jpg",
+    "title": "해동용궁사",
+    "sourceFile": "해동용궁사_사찰_전경.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "박혜민"
+  },
+  "jeju-seongsan": {
+    "file": "jeju-seongsan.jpg",
+    "title": "성산일출봉",
+    "sourceFile": "성산일출봉_천연보호구역_2019년_촬영(출처_문화재청_대변인실).jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%82%B0%EC%9D%BC%EC%B6%9C%EB%B4%89",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Korea Heritage Service"
+  },
+  "jeju-udo": {
+    "file": "jeju-udo.jpg",
+    "title": "우도",
+    "sourceFile": "Udo_(satellite_image).jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%8F%84",
+    "license": "KOGL Type 1",
+    "licenseUrl": "http://www.kogl.or.kr/info/licenseType1.do",
+    "artist": "KOMPSAT-3 / Arirang-3"
+  },
+  "jeju-hallasan": {
+    "file": "jeju-hallasan.jpg",
+    "title": "한라산",
+    "sourceFile": "KOCIS_Halla_Mountain_in_Jeju-do_(6387785543).jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%ED%95%9C%EB%9D%BC%EC%82%B0",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Korea.net / Korean Culture and Information Service"
+  },
+  "gyeongju-bulguksa": {
+    "file": "gyeongju-bulguksa.jpg",
+    "title": "불국사",
+    "sourceFile": "Lotus_Flower_Bridge_and_Seven_Treasure_Bridge_at_Bulguksa_in_Gyeongju,_Korea.jpg",
+    "sourcePage": "https://ko.wikipedia.org/wiki/%EB%B6%88%EA%B5%AD%EC%82%AC",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "artist": "Unknown authorUnknown author"
+  }
+}
